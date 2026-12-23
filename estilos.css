@@ -61,7 +61,8 @@ figcaption{color:#fff;font-weight:600;padding:14px 18px}
 .pie{margin-top:16px}
 
 .comedor{background:var(--azul) url(img/tejido-azul.svg) right -260px bottom -260px/820px no-repeat;color:#fff;padding-block:84px}
-.comedor .ancho{display:grid;grid-template-columns:.8fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.comedor{position:relative;overflow:hidden}.comedor .ancho{position:relative;display:grid;grid-template-columns:minmax(0,520px) 1fr;gap:clamp(32px,6vw,88px);align-items:center}
+.comedor .adorno{position:absolute;width:620px;left:-210px;bottom:-210px}
 .comedor h2{margin-bottom:20px}
 .experiencia{background:var(--azul) url(img/tejido-azul.svg) right -240px top -240px/820px no-repeat;color:#fff;padding-block:96px}
 .cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin:44px 0 56px}.cifras div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
@@ -99,7 +100,7 @@ footer{background:var(--mar);color:#fff;padding-block:40px 56px}footer .ancho{di
  .menu{display:block}nav{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;align-items:flex-start;gap:4px;background:var(--azul);padding:12px var(--lado) 24px}nav.abierto{display:flex}
  .portada .ancho,.comedor .ancho,.proyectos,.contacto .ancho,.lista,.nosotros .ancho{grid-template-columns:1fr}
  .portada .ancho{padding-block:40px 110px}.ruleta{width:100%}.mandos p{min-width:0;flex:1}
- .galeria{grid-template-columns:1fr;gap:16px}.chalecos{grid-template-columns:1fr;gap:16px}.comedor img{max-width:340px;margin-inline:auto}.entidades{grid-template-columns:1fr 1fr;gap:22px 20px}
+ .galeria{grid-template-columns:1fr;gap:16px}.chalecos{grid-template-columns:1fr;gap:16px}.comedor .adorno{display:none}.entidades{grid-template-columns:1fr 1fr;gap:22px 20px}
  .nosotros .ancho{gap:0}.nosotros .ancho>div{order:-1;padding-bottom:40px}.mujer{max-width:360px;margin-inline:auto}
  .trabajos,.experiencia,.garantias,.comedor{padding-block:68px}.contacto .ancho{padding-block:68px 150px}
  .cifras{grid-template-columns:1fr;gap:24px}
