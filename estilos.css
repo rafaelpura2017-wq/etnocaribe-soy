@@ -53,11 +53,11 @@ nav .boton{padding:12px 18px;font-size:1rem}
 .rojo{background:var(--rojo)}.azul{background:var(--mar)}.verde{background:var(--verde)}.paneles .amarillo{background:var(--amarillo);color:var(--azul)}
 
 .trabajos{padding-block:96px;background:url(img/tejido-claro.svg) right -260px top -260px/760px no-repeat}
-.galeria{display:grid;grid-template-columns:repeat(6,1fr);gap:24px;margin-top:40px}
-figure{grid-column:span 2;background:var(--azul)}.grande-foto{grid-column:span 3}
+.galeria{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+figure{background:var(--azul)}
 figure img{width:100%;aspect-ratio:3/2;object-fit:cover}
 figcaption{color:#fff;font-weight:600;padding:14px 18px}
-.chalecos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:24px}.chalecos img{aspect-ratio:1}.chalecos figure{grid-column:auto}
+.chalecos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:24px}.chalecos img{aspect-ratio:1}
 .pie{margin-top:16px}
 
 .comedor{background:var(--azul) url(img/tejido-azul.svg) right -260px bottom -260px/820px no-repeat;color:#fff;padding-block:84px}
@@ -99,7 +99,7 @@ footer{background:var(--mar);color:#fff;padding-block:40px 56px}footer .ancho{di
  .menu{display:block}nav{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;align-items:flex-start;gap:4px;background:var(--azul);padding:12px var(--lado) 24px}nav.abierto{display:flex}
  .portada .ancho,.comedor .ancho,.proyectos,.contacto .ancho,.lista,.nosotros .ancho{grid-template-columns:1fr}
  .portada .ancho{padding-block:40px 110px}.ruleta{width:100%}.mandos p{min-width:0;flex:1}
- .galeria{grid-template-columns:1fr;gap:16px}figure,.grande-foto{grid-column:auto}.chalecos{grid-template-columns:1fr;gap:16px}.comedor img{max-width:340px;margin-inline:auto}.entidades{grid-template-columns:1fr 1fr;gap:22px 20px}
+ .galeria{grid-template-columns:1fr;gap:16px}.chalecos{grid-template-columns:1fr;gap:16px}.comedor img{max-width:340px;margin-inline:auto}.entidades{grid-template-columns:1fr 1fr;gap:22px 20px}
  .nosotros .ancho{gap:0}.nosotros .ancho>div{order:-1;padding-bottom:40px}.mujer{max-width:360px;margin-inline:auto}
  .trabajos,.experiencia,.garantias,.comedor{padding-block:68px}.contacto .ancho{padding-block:68px 150px}
  .cifras{grid-template-columns:1fr;gap:24px}
