@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;900&display=swap">
-<link rel="stylesheet" href="estilos.css?v=7">
+<link rel="stylesheet" href="estilos.css?v=8">
 </head>
 <body>
 <a class="saltar" href="#contenido">Ir al contenido</a>
@@ -63,7 +63,14 @@
 <section class="comedor" id="comedor">
   <img class="adorno" src="img/anillos.svg?v=2" alt="">
   <div class="ancho">
-    <img class="foto" loading="lazy" src="img/comedor-turbaco.webp" width="960" height="1280" alt="Niños y familias comiendo en el comedor comunitario">
+    <div class="pase" role="group" aria-label="Fotos del comedor">
+      <div class="cuadros">
+        <img class="activa" loading="lazy" src="img/comedor-turbaco.webp" width="960" height="1280" alt="Niños y familias comiendo en el comedor comunitario" data-nombre="Hora de comer">
+        <img loading="lazy" src="img/comedor-cocina.webp" width="960" height="1280" alt="Una trabajadora con gorro, tapabocas y guantes sirve las porciones" data-nombre="Servicio de alimentos">
+        <img loading="lazy" src="img/comedor-patio.webp" width="960" height="1280" alt="Mesas del comedor con vista al patio y sus kioscos" data-nombre="Mesas al aire libre">
+      </div>
+      <div class="mandos" hidden><button type="button" data-paso="-1" aria-label="Foto anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><p>Hora de comer</p><button type="button" data-paso="1" aria-label="Foto siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><button type="button" class="pausa" aria-label="Detener las fotos"><svg viewBox="0 0 24 24"><path class="p" d="M9 6v12M15 6v12"/><path class="s" d="M8 5l11 7-11 7z"/></svg></button></div>
+    </div>
     <div>
       <h2>Comedor comunitario en Turbaco</h2>
       <p class="grande">Hoy servimos alimentación a la niñez y la comunidad en Turbaco, Bolívar. Es un contrato en ejecución.</p>
@@ -151,6 +158,6 @@
 
 <a class="flotante" href="https://wa.me/573165345709?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios." aria-label="Escribir por WhatsApp"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 41l2.600-9.500A18 18 0 1 1 16.500 38.400z"/><path class="tel" d="M17 15c-2 2-2 5 1 9s7 7 10 8c3 .7 5-.6 6-3l-5-3-2.500 2c-3-1-5.500-3.500-6.500-6l2-2.300-2.300-4.700z"/></svg><span>WhatsApp</span></a>
 <footer><div class="ancho"><img loading="lazy" src="img/emblema.webp" width="900" height="735" alt="Emblema de la Corporación Etnocaribe Soy"><p>Juntos construimos territorio, identidad y dignidad.<br>NIT 901.825.115-8. Cartagena de Indias, Bolívar.</p></div></footer>
-<script src="sitio.js?v=4"></script>
+<script src="sitio.js?v=5"></script>
 </body>
 </html>
