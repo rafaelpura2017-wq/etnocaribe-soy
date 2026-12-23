@@ -56,7 +56,7 @@ nav .boton{padding:12px 18px;font-size:1rem}
 .galeria{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
 figure{background:var(--azul)}
 figure img{width:100%;aspect-ratio:3/2;object-fit:cover}
-figcaption{color:#fff;font-weight:600;padding:14px 18px}
+figcaption{color:#fff;font-weight:600;padding:14px 18px}figcaption span{display:block;margin-top:4px;font-weight:400;font-size:1rem;line-height:1.45}
 .chalecos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:24px}.chalecos img{aspect-ratio:1}
 .pie{margin-top:16px}
 
