@@ -40,3 +40,17 @@ circulo.addEventListener('mouseleave', () => { encima = false; });
 mandos.hidden = false;
 mostrar(0);
 programar();
+
+// Las secciones aparecen al bajar
+if ('IntersectionObserver' in window) {
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const ver = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('vista'); ver.unobserve(e.target); }
+    }), { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('section:not(.portada) h2, .comedor img, figure, .cifras > div, .entidades, .proyectos article, .mujer, .lista > div')
+      .forEach(e => { if (e.getBoundingClientRect().top > innerHeight) { e.classList.add('aparece'); ver.observe(e); } });
+  }
+  // El botón flotante se esconde donde ya está el formulario
+  const flotante = document.querySelector('.flotante');
+  new IntersectionObserver(es => flotante.classList.toggle('fuera', es[0].isIntersecting)).observe(document.querySelector('#cotizar'));
+}
