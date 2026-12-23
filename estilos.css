@@ -57,7 +57,7 @@ nav .boton{padding:12px 18px;font-size:1rem}
 figure{background:var(--azul)}
 figure img{width:100%;aspect-ratio:3/2;object-fit:cover}
 figcaption{color:#fff;font-weight:600;padding:14px 18px}figcaption span{display:block;margin-top:4px;font-weight:400;font-size:1rem;line-height:1.45}
-.chalecos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:24px}.chalecos img{aspect-ratio:1}
+.chalecos{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:24px}.chalecos img{aspect-ratio:1}
 .pie{margin-top:16px}
 
 .comedor{background:var(--azul) url(img/tejido-azul.svg) right -260px bottom -260px/820px no-repeat;color:#fff;padding-block:84px}
@@ -102,10 +102,10 @@ footer{background:var(--mar);color:#fff;padding-block:40px 56px}footer .ancho{di
  .menu{display:block}nav{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;align-items:flex-start;gap:4px;background:var(--azul);padding:12px var(--lado) 24px}nav.abierto{display:flex}
  .portada .ancho,.comedor .ancho,.proyectos,.contacto .ancho,.lista,.nosotros .ancho{grid-template-columns:1fr}
  .portada .ancho{padding-block:40px 110px}.ruleta{width:100%}.mandos p{min-width:0;flex:1}
- .galeria{grid-template-columns:1fr;gap:16px}.chalecos{grid-template-columns:1fr;gap:16px}.comedor .adorno{display:none}.entidades{grid-template-columns:1fr 1fr;gap:22px 20px}
+ .galeria{grid-template-columns:1fr;gap:16px}.chalecos{grid-template-columns:1fr 1fr;gap:16px}.comedor .adorno{display:none}.entidades{grid-template-columns:1fr 1fr;gap:22px 20px}
  .nosotros .ancho{gap:0}.nosotros .ancho>div{order:-1;padding-bottom:40px}.mujer{max-width:360px;margin-inline:auto}
  .trabajos,.experiencia,.garantias,.comedor{padding-block:68px}.contacto .ancho{padding-block:68px 150px}
  .cifras{grid-template-columns:1fr;gap:24px}
 }
-@media(max-width:540px){.paneles{grid-template-columns:1fr}.paneles article{padding-block:36px}footer .ancho{flex-direction:column;align-items:flex-start}form{padding:22px}.entidades{grid-template-columns:1fr;gap:16px}.lista>div{gap:18px}.lista .icono{width:56px;height:56px}.flotante{right:14px;bottom:14px;padding:9px}.flotante span{display:none}}
+@media(max-width:540px){.chalecos{grid-template-columns:1fr}.paneles{grid-template-columns:1fr}.paneles article{padding-block:36px}footer .ancho{flex-direction:column;align-items:flex-start}form{padding:22px}.entidades{grid-template-columns:1fr;gap:16px}.lista>div{gap:18px}.lista .icono{width:56px;height:56px}.flotante{right:14px;bottom:14px;padding:9px}.flotante span{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.anillos{animation:none}.fotos img{transition:none;transform:none}.cuadros img{transition:none}.aparece{opacity:1;transform:none}}
