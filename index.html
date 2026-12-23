@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;900&display=swap">
-<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="estilos.css?v=2">
 </head>
 <body>
 <a class="saltar" href="#contenido">Ir al contenido</a>
@@ -37,7 +37,17 @@
       <p>Dotación, formación, asesoría legal y logística para las instituciones educativas del Caribe colombiano.</p>
       <div class="acciones"><a class="boton" href="#contacto">Pedir cotización</a><a class="enlace" href="#servicios">Ver servicios</a></div>
     </div>
-    <div class="rueda"><img class="anillos" src="img/anillos.svg" alt=""><img class="foto" src="img/vestuario.webp" width="900" height="900" alt="Vestuario de danza estampado con frutas y canasto de mangos"></div>
+    <div class="ruleta" role="group" aria-label="Fotos de nuestros trabajos"><div class="rueda"><img class="anillos" src="img/anillos.svg?v=2" alt=""><div class="fotos">
+        <img class="activa" src="img/vestuario.webp" width="900" height="900" alt="Vestuario de danza estampado con frutas y canasto de mangos" data-nombre="Vestuario artístico">
+        <img src="img/rueda-deportivos.webp" width="800" height="800" alt="Uniformes deportivos con número" data-nombre="Uniformes deportivos">
+        <img src="img/rueda-chaleco-paz.webp" width="800" height="800" alt="Chaleco con estampado La paz es el flow" data-nombre="Chalecos estampados">
+        <img src="img/rueda-danza.webp" width="800" height="800" alt="Vestido de danza con canasto de frutas" data-nombre="Trajes para danza">
+        <img src="img/rueda-entrega.webp" width="800" height="800" alt="Uniformes sobre la mesa, listos para entregar" data-nombre="Entrega de uniformes">
+        <img src="img/rueda-chaleco-abuela.webp" width="800" height="800" alt="Chaleco con estampado El sazón de la abuela" data-nombre="Estampados a su medida">
+        <img src="img/rueda-chaleco-frente.webp" width="800" height="800" alt="Chaleco blanco con escudo institucional" data-nombre="Chalecos con escudo">
+      </div></div>
+      <div class="mandos" hidden><button type="button" data-paso="-1" aria-label="Foto anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><p>Vestuario artístico</p><button type="button" data-paso="1" aria-label="Foto siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><button type="button" class="pausa" aria-label="Detener las fotos"><svg viewBox="0 0 24 24"><path class="p" d="M9 6v12M15 6v12"/><path class="s" d="M8 5l11 7-11 7z"/></svg></button></div>
+    </div>
   </div>
   <img class="olas" src="img/olas.svg" alt="">
 </section>
@@ -132,6 +142,6 @@
 </main>
 
 <footer><div class="ancho"><img loading="lazy" src="img/emblema.webp" width="900" height="735" alt="Emblema de la Corporación Etnocaribe Soy"><p>Juntos construimos territorio, identidad y dignidad.<br>NIT 901.825.115-8. Cartagena de Indias, Bolívar.</p></div></footer>
-<script src="sitio.js"></script>
+<script src="sitio.js?v=2"></script>
 </body>
 </html>
