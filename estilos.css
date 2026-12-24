@@ -65,7 +65,7 @@ figcaption{color:#fff;font-weight:600;padding:14px 18px}figcaption span{display:
 .cuadros{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--mar)}
 .cuadros img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s}.cuadros .activa{opacity:1}
 .comedor .adorno{position:absolute;width:620px;left:-210px;top:-210px}
-.comedor h2{margin-bottom:20px}
+.comedor h2{margin-bottom:20px}.aliado{color:var(--amarillo);font-weight:600;font-size:clamp(1.3rem,2.1vw,1.8rem);line-height:1.3;margin:0 0 20px;text-wrap:balance}
 .experiencia{background:var(--azul) url(img/tejido-azul.svg) right -240px top -240px/820px no-repeat;color:#fff;padding-block:96px}
 .cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin:44px 0 56px}.cifras div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
 dd{margin:0;font-weight:900;font-size:clamp(4rem,9vw,7.5rem);line-height:1;color:var(--amarillo)}dt{font-size:1.15rem;max-width:20ch}
